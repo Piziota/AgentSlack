@@ -1,0 +1,74 @@
+name: Build unsigned IPA
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-unsigned-ipa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test-and-package:
+    name: Test, build, and package IPA
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7.0.1
+
+      - name: Select Xcode
+        run: bash scripts/ci/select-xcode.sh
+
+      - name: Show available simulators
+        run: xcrun simctl list devices available
+
+      - name: Run unit tests on an iOS Simulator
+        run: |
+          set -euo pipefail
+          destination="$(bash scripts/ci/select-simulator.sh)"
+          echo "Testing with destination: $destination"
+          xcodebuild test \
+            -project AgentSlack.xcodeproj \
+            -scheme AgentSlack \
+            -destination "$destination" \
+            -configuration Debug \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            | tee "$RUNNER_TEMP/xcodebuild-test.log"
+
+      - name: Build Release for a physical iPhone without code signing
+        run: |
+          set -euo pipefail
+          xcodebuild build \
+            -project AgentSlack.xcodeproj \
+            -scheme AgentSlack \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination "generic/platform=iOS" \
+            -derivedDataPath "$RUNNER_TEMP/DerivedData" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGN_STYLE=Manual \
+            DEVELOPMENT_TEAM="" \
+            | tee "$RUNNER_TEMP/xcodebuild-release.log"
+
+      - name: Package unsigned AgentSlack.ipa
+        run: |
+          set -euo pipefail
+          app_path="$RUNNER_TEMP/DerivedData/Build/Products/Release-iphoneos/AgentSlack.app"
+          mkdir -p "$RUNNER_TEMP/ipa"
+          bash scripts/ci/package-unsigned-ipa.sh "$app_path" "$RUNNER_TEMP/ipa/AgentSlack.ipa"
+          unzip -l "$RUNNER_TEMP/ipa/AgentSlack.ipa" | grep "Payload/AgentSlack.app/Info.plist"
+
+      - name: Upload unsigned IPA
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: AgentSlack-unsigned-ipa
+          path: ${{ runner.temp }}/ipa/AgentSlack.ipa
+          if-no-files-found: error
+          retention-days: 14

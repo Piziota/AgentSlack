@@ -1,0 +1,506 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		6A812A8F72C3E898A7972966 /* AgentSlackApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentSlackApp.swift; sourceTree = "<group>"; };
+		A92790EBAA5D0F1CC4E15A3F /* AgentSlackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A812A8F72C3E898A7972966 /* AgentSlackApp.swift */; };
+		F27699ED90994134F12D5539 /* DemoResponder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoResponder.swift; sourceTree = "<group>"; };
+		2FEC4272447C638D831A70CD /* DemoResponder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F27699ED90994134F12D5539 /* DemoResponder.swift */; };
+		55DB81A00CE74A3ACE83FDD9 /* GroupOrchestrator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroupOrchestrator.swift; sourceTree = "<group>"; };
+		C601F2D5DF11DE18AA37842F /* GroupOrchestrator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55DB81A00CE74A3ACE83FDD9 /* GroupOrchestrator.swift */; };
+		71705F4272FDEC0475228959 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		2B810B3F123C1DC994CA8EDD /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71705F4272FDEC0475228959 /* KeychainStore.swift */; };
+		B6E3604B69DDA919B8631678 /* LLMClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LLMClient.swift; sourceTree = "<group>"; };
+		6EC77EAB1F31F08F88F44233 /* LLMClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6E3604B69DDA919B8631678 /* LLMClient.swift */; };
+		0C5E3611151B950F3FB1A73B /* MentionParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MentionParser.swift; sourceTree = "<group>"; };
+		822E51F35BD4519D345DB34D /* MentionParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C5E3611151B950F3FB1A73B /* MentionParser.swift */; };
+		5A63CE9147B9A86709A821E4 /* MessageBlockParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageBlockParser.swift; sourceTree = "<group>"; };
+		6CE8980C45514594CD4DCD19 /* MessageBlockParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A63CE9147B9A86709A821E4 /* MessageBlockParser.swift */; };
+		FAFD9AECEE34F28F44709550 /* PersistenceStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceStore.swift; sourceTree = "<group>"; };
+		CE9B8CD6EC7323AB578BE9F9 /* PersistenceStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAFD9AECEE34F28F44709550 /* PersistenceStore.swift */; };
+		AAA0E071898D39C9FDF70A13 /* SSEParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSEParser.swift; sourceTree = "<group>"; };
+		B0C195D251FA0DDAB54F8F8E /* SSEParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA0E071898D39C9FDF70A13 /* SSEParser.swift */; };
+		72D8F293DC36A37191AB27CC /* StarterData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarterData.swift; sourceTree = "<group>"; };
+		8411DC9FC1A27B5A99CB3F28 /* StarterData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72D8F293DC36A37191AB27CC /* StarterData.swift */; };
+		A900F6FAACC78388D4DEC765 /* Agent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Agent.swift; sourceTree = "<group>"; };
+		9EF88441D4007D1375DF794E /* Agent.swift in Sources */ = {isa = PBXBuildFile; fileRef = A900F6FAACC78388D4DEC765 /* Agent.swift */; };
+		134DAC6C746C57711C46641B /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		D2371C6568976653DB7CC2CA /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 134DAC6C746C57711C46641B /* AppSettings.swift */; };
+		6EDCAF56A3D506A350F562FA /* Channel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Channel.swift; sourceTree = "<group>"; };
+		111FB9261CC0488F7024D0F6 /* Channel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EDCAF56A3D506A350F562FA /* Channel.swift */; };
+		D4A45CC19AEF265FABA88EF3 /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMessage.swift; sourceTree = "<group>"; };
+		7E9588AE3E17178B6C753FF6 /* ChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4A45CC19AEF265FABA88EF3 /* ChatMessage.swift */; };
+		FA9F72B243A02CB2FE4D3CE6 /* WorkspaceStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceStore.swift; sourceTree = "<group>"; };
+		74C8A8BCC8C9F9AC6CB029AD /* WorkspaceStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA9F72B243A02CB2FE4D3CE6 /* WorkspaceStore.swift */; };
+		EDF2A889DE0081E3FCB02685 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		903478E7D962B7FAB07D9334 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDF2A889DE0081E3FCB02685 /* AppTheme.swift */; };
+		4FF80EA16C91B1F24D65222C /* AgentListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentListView.swift; sourceTree = "<group>"; };
+		3682930BB9CD16DA0522763E /* AgentListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FF80EA16C91B1F24D65222C /* AgentListView.swift */; };
+		9542C4EA80F680890C006C19 /* ChannelEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelEditorView.swift; sourceTree = "<group>"; };
+		8400C7D306EC9465CA4AC49D /* ChannelEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9542C4EA80F680890C006C19 /* ChannelEditorView.swift */; };
+		A97D70188E6C1CD36B4F62DF /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		E1BE66B84EFBD5EB0D4535B5 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A97D70188E6C1CD36B4F62DF /* ChatView.swift */; };
+		116CBA48A9F855BF8A54110C /* ComposerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposerView.swift; sourceTree = "<group>"; };
+		9B84D8BA19DA1D429D815444 /* ComposerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 116CBA48A9F855BF8A54110C /* ComposerView.swift */; };
+		72EE2495BA3105AC5CF988EC /* MarkdownMessageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownMessageView.swift; sourceTree = "<group>"; };
+		513EF8DC99626F29DD94D31F /* MarkdownMessageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72EE2495BA3105AC5CF988EC /* MarkdownMessageView.swift */; };
+		EEAE7BA7AAD469CAD6546363 /* MessageRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageRowView.swift; sourceTree = "<group>"; };
+		B56FEC5CC738E104F387F5BF /* MessageRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEAE7BA7AAD469CAD6546363 /* MessageRowView.swift */; };
+		8BB686059A576C00F6962317 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		3C20DCE0509ECC66E5C17F50 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BB686059A576C00F6962317 /* RootView.swift */; };
+		0E72AECE774D3786CDB8F153 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		C475FF598A1269B5DE754083 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E72AECE774D3786CDB8F153 /* SettingsView.swift */; };
+		C00B7D5FCD4ECABABEC331FE /* ThreadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThreadView.swift; sourceTree = "<group>"; };
+		72B5BE4AE4B04278E671F944 /* ThreadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00B7D5FCD4ECABABEC331FE /* ThreadView.swift */; };
+		138A25C0DB7CF26C42784555 /* WorkspaceHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceHomeView.swift; sourceTree = "<group>"; };
+		2817E9B5F0C51426E3A80872 /* WorkspaceHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 138A25C0DB7CF26C42784555 /* WorkspaceHomeView.swift */; };
+		A324105B4948EA20C3350524 /* GroupOrchestratorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroupOrchestratorTests.swift; sourceTree = "<group>"; };
+		7530C6D488D0E6A76E9B1EEC /* GroupOrchestratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A324105B4948EA20C3350524 /* GroupOrchestratorTests.swift */; };
+		35161300C3AF7B49C0C78708 /* MentionParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MentionParserTests.swift; sourceTree = "<group>"; };
+		289A8102024EE1B3860C6E4B /* MentionParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35161300C3AF7B49C0C78708 /* MentionParserTests.swift */; };
+		9A7FC3B5AB78451BF4F0012B /* PersistenceAndDemoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceAndDemoTests.swift; sourceTree = "<group>"; };
+		F5183D082D14870F775A3B9D /* PersistenceAndDemoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A7FC3B5AB78451BF4F0012B /* PersistenceAndDemoTests.swift */; };
+		9891893EC2B6EC1712623CC8 /* SSEParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSEParserTests.swift; sourceTree = "<group>"; };
+		AE5726BC4D453622FED2CC3B /* SSEParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9891893EC2B6EC1712623CC8 /* SSEParserTests.swift */; };
+		7DF371221373A897261298A7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		20DDA1EF970C365A16F71374 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7DF371221373A897261298A7 /* Assets.xcassets */; };
+		E47473C1C78A6A4F0644A1C6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		571CD3829D85311D5626CD79 /* AgentSlack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AgentSlack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BE96C569CF148F6020319A8D /* AgentSlackTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AgentSlackTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		56A1B566039BA486F2D6DC66 /* AgentSlack */ = {
+			isa = PBXGroup;
+			children = (
+				5962BE15CB590FCD4D0ACFA1,
+				F526AAAD9C2FEBCC950ED535,
+				FE27FFBE1887E4F403EF954E,
+				73212FB8080CAC21C23735D8,
+				9D627FDA59C3F7CC6A0AC4FA,
+				6A812A8F72C3E898A7972966,
+				7DF371221373A897261298A7,
+				E47473C1C78A6A4F0644A1C6,
+			);
+			path = AgentSlack;
+			sourceTree = "<group>";
+		};
+		5962BE15CB590FCD4D0ACFA1 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				F27699ED90994134F12D5539,
+				55DB81A00CE74A3ACE83FDD9,
+				71705F4272FDEC0475228959,
+				B6E3604B69DDA919B8631678,
+				0C5E3611151B950F3FB1A73B,
+				5A63CE9147B9A86709A821E4,
+				FAFD9AECEE34F28F44709550,
+				AAA0E071898D39C9FDF70A13,
+				72D8F293DC36A37191AB27CC,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		F526AAAD9C2FEBCC950ED535 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A900F6FAACC78388D4DEC765,
+				134DAC6C746C57711C46641B,
+				6EDCAF56A3D506A350F562FA,
+				D4A45CC19AEF265FABA88EF3,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FE27FFBE1887E4F403EF954E /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				FA9F72B243A02CB2FE4D3CE6,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		73212FB8080CAC21C23735D8 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				EDF2A889DE0081E3FCB02685,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		9D627FDA59C3F7CC6A0AC4FA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				4FF80EA16C91B1F24D65222C,
+				9542C4EA80F680890C006C19,
+				A97D70188E6C1CD36B4F62DF,
+				116CBA48A9F855BF8A54110C,
+				72EE2495BA3105AC5CF988EC,
+				EEAE7BA7AAD469CAD6546363,
+				8BB686059A576C00F6962317,
+				0E72AECE774D3786CDB8F153,
+				C00B7D5FCD4ECABABEC331FE,
+				138A25C0DB7CF26C42784555,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		092DEE1B9E766B1416E25C03 /* AgentSlackTests */ = {
+			isa = PBXGroup;
+			children = (
+				A324105B4948EA20C3350524 /* GroupOrchestratorTests.swift */,
+				35161300C3AF7B49C0C78708 /* MentionParserTests.swift */,
+				9A7FC3B5AB78451BF4F0012B /* PersistenceAndDemoTests.swift */,
+				9891893EC2B6EC1712623CC8 /* SSEParserTests.swift */,
+			);
+			path = AgentSlackTests;
+			sourceTree = "<group>";
+		};
+		CC0F68FE2D81F9614883F277 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				571CD3829D85311D5626CD79 /* AgentSlack.app */,
+				BE96C569CF148F6020319A8D /* AgentSlackTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		956934E60556FDCE0710C957 = {
+			isa = PBXGroup;
+			children = (
+				56A1B566039BA486F2D6DC66 /* AgentSlack */,
+				092DEE1B9E766B1416E25C03 /* AgentSlackTests */,
+				CC0F68FE2D81F9614883F277 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6F2AC85242E106CDBA05FA27 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A92790EBAA5D0F1CC4E15A3F /* AgentSlackApp.swift in Sources */,
+				2FEC4272447C638D831A70CD /* DemoResponder.swift in Sources */,
+				C601F2D5DF11DE18AA37842F /* GroupOrchestrator.swift in Sources */,
+				2B810B3F123C1DC994CA8EDD /* KeychainStore.swift in Sources */,
+				6EC77EAB1F31F08F88F44233 /* LLMClient.swift in Sources */,
+				822E51F35BD4519D345DB34D /* MentionParser.swift in Sources */,
+				6CE8980C45514594CD4DCD19 /* MessageBlockParser.swift in Sources */,
+				CE9B8CD6EC7323AB578BE9F9 /* PersistenceStore.swift in Sources */,
+				B0C195D251FA0DDAB54F8F8E /* SSEParser.swift in Sources */,
+				8411DC9FC1A27B5A99CB3F28 /* StarterData.swift in Sources */,
+				9EF88441D4007D1375DF794E /* Agent.swift in Sources */,
+				D2371C6568976653DB7CC2CA /* AppSettings.swift in Sources */,
+				111FB9261CC0488F7024D0F6 /* Channel.swift in Sources */,
+				7E9588AE3E17178B6C753FF6 /* ChatMessage.swift in Sources */,
+				74C8A8BCC8C9F9AC6CB029AD /* WorkspaceStore.swift in Sources */,
+				903478E7D962B7FAB07D9334 /* AppTheme.swift in Sources */,
+				3682930BB9CD16DA0522763E /* AgentListView.swift in Sources */,
+				8400C7D306EC9465CA4AC49D /* ChannelEditorView.swift in Sources */,
+				E1BE66B84EFBD5EB0D4535B5 /* ChatView.swift in Sources */,
+				9B84D8BA19DA1D429D815444 /* ComposerView.swift in Sources */,
+				513EF8DC99626F29DD94D31F /* MarkdownMessageView.swift in Sources */,
+				B56FEC5CC738E104F387F5BF /* MessageRowView.swift in Sources */,
+				3C20DCE0509ECC66E5C17F50 /* RootView.swift in Sources */,
+				C475FF598A1269B5DE754083 /* SettingsView.swift in Sources */,
+				72B5BE4AE4B04278E671F944 /* ThreadView.swift in Sources */,
+				2817E9B5F0C51426E3A80872 /* WorkspaceHomeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		846A64CD9838DB7DA8B7EDB2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7530C6D488D0E6A76E9B1EEC /* GroupOrchestratorTests.swift in Sources */,
+				289A8102024EE1B3860C6E4B /* MentionParserTests.swift in Sources */,
+				F5183D082D14870F775A3B9D /* PersistenceAndDemoTests.swift in Sources */,
+				AE5726BC4D453622FED2CC3B /* SSEParserTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1C0BD0E8D32FBBB7D9A267A4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C0A08F0B2127DB9EFBF36B10 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F78B3D85826E089D77514644 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20DDA1EF970C365A16F71374 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		80D7317E9D761700D55FDA7E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B5347C70C81E62D5D019C8FB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3CF92D32E5C5A22CDC3CB9A1;
+			remoteInfo = AgentSlack;
+		};
+		43CB7F02FF376DAD785D4032 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3CF92D32E5C5A22CDC3CB9A1 /* AgentSlack */;
+			targetProxy = B5347C70C81E62D5D019C8FB /* PBXContainerItemProxy */;
+		};
+		3CF92D32E5C5A22CDC3CB9A1 /* AgentSlack */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA3E5460833759F4F5BC6DD4 /* Build configuration list for PBXNativeTarget "AgentSlack" */;
+			buildPhases = (
+				6F2AC85242E106CDBA05FA27 /* Sources */,
+				1C0BD0E8D32FBBB7D9A267A4 /* Frameworks */,
+				F78B3D85826E089D77514644 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AgentSlack;
+			productName = AgentSlack;
+			productReference = 571CD3829D85311D5626CD79 /* AgentSlack.app */;
+			productType = "com.apple.product-type.application";
+		};
+		956A38893B0ADC988E591F95 /* AgentSlackTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0DC55602353F3147453BC958 /* Build configuration list for PBXNativeTarget "AgentSlackTests" */;
+			buildPhases = (
+				846A64CD9838DB7DA8B7EDB2 /* Sources */,
+				C0A08F0B2127DB9EFBF36B10 /* Frameworks */,
+				80D7317E9D761700D55FDA7E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				43CB7F02FF376DAD785D4032 /* PBXTargetDependency */,
+			);
+			name = AgentSlackTests;
+			productName = AgentSlackTests;
+			productReference = BE96C569CF148F6020319A8D /* AgentSlackTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					3CF92D32E5C5A22CDC3CB9A1 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					956A38893B0ADC988E591F95 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 3CF92D32E5C5A22CDC3CB9A1;
+					};
+				};
+			};
+			buildConfigurationList = 388C81DB06DA9416BE91A80E /* Build configuration list for PBXProject "AgentSlack" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 956934E60556FDCE0710C957;
+			productRefGroup = CC0F68FE2D81F9614883F277 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3CF92D32E5C5A22CDC3CB9A1 /* AgentSlack */,
+				956A38893B0ADC988E591F95 /* AgentSlackTests */,
+			);
+		};
+		9072BED24623CD4BD5318C4D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BE1C9ED33C6201F2A13F335A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FE4401F1864E6D214ECAB450 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AgentSlack/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AgentSlack;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.agentslack.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+
+			};
+			name = Debug;
+		};
+		AF37EF8BEBDCB8D4C98E7CA2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AgentSlack/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AgentSlack;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.agentslack.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+
+			};
+			name = Release;
+		};
+		8C92372A2EE57C30E332DFF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.agentslack.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AgentSlack.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AgentSlack";
+
+			};
+			name = Debug;
+		};
+		36D06C8B9F3F632BFC19DEED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.agentslack.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AgentSlack.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AgentSlack";
+
+			};
+			name = Release;
+		};
+		388C81DB06DA9416BE91A80E /* Build configuration list for PBXProject "AgentSlack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9072BED24623CD4BD5318C4D /* Debug */,
+				BE1C9ED33C6201F2A13F335A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA3E5460833759F4F5BC6DD4 /* Build configuration list for PBXNativeTarget "AgentSlack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE4401F1864E6D214ECAB450 /* Debug */,
+				AF37EF8BEBDCB8D4C98E7CA2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0DC55602353F3147453BC958 /* Build configuration list for PBXNativeTarget "AgentSlackTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C92372A2EE57C30E332DFF9 /* Debug */,
+				36D06C8B9F3F632BFC19DEED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
